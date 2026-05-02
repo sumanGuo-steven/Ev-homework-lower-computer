@@ -1,0 +1,65 @@
+# STM32 / CubeMX / Keil generated files
+
+# Build outputs
+Debug/
+Release/
+build/
+Build/
+cmake-build-*/
+out/
+Objects/
+Listings/
+*.o
+*.obj
+*.d
+*.map
+*.hex
+*.bin
+*.elf
+*.axf
+*.lst
+*.sct
+*.dep
+*.bak
+
+# Keil MDK temporary files
+MDK-ARM/**/Objects/
+MDK-ARM/**/Listings/
+MDK-ARM/**/Debug/
+MDK-ARM/**/Release/
+MDK-ARM/**/*.htm
+MDK-ARM/**/*.sct
+MDK-ARM/**/*.crf
+MDK-ARM/**/*.lnp
+MDK-ARM/**/*.i
+MDK-ARM/**/*.rpt
+MDK-ARM/**/*.tmp
+MDK-ARM/**/*.bak
+MDK-ARM/**/*.build_log.txt
+*.uvguix.*
+*.uvoptx
+*.uvprojx.user
+
+# CubeMX / STM32CubeIDE generated metadata and caches
+.mxproject
+.settings/
+.cproject
+.project
+.metadata/
+.cache/
+*.launch
+
+# VS Code and generic editor noise
+.vscode/
+.history/
+*.swp
+*.swo
+*~
+
+# Python / test tooling caches if they appear in the repo
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
